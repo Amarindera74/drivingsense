@@ -1,10 +1,10 @@
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   color: #1F2933;
 }
 
+/* HERO */
 header {
   background: #0A5ED7;
   color: white;
@@ -12,20 +12,39 @@ header {
   text-align: center;
 }
 
-.btn {
+header .btn {
   background: white;
   color: #0A5ED7;
   padding: 12px 25px;
+  margin: 10px 5px;
   text-decoration: none;
   border-radius: 5px;
   font-weight: bold;
 }
 
+header .btn.secondary {
+  background: #1F2933;
+  color: white;
+}
+
+/* SECTIONS */
 section {
   padding: 50px 20px;
   text-align: center;
 }
 
+/* ABOUT */
+.about ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about li {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* SERVICES CARDS */
 .services .cards {
   display: flex;
   flex-wrap: wrap;
@@ -38,11 +57,32 @@ section {
   padding: 20px;
   width: 280px;
   border-radius: 8px;
+  text-align: center;
 }
 
+.card .btn {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* GALLERY */
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.gallery-grid img {
+  width: 250px;
+  border-radius: 8px;
+}
+
+/* FOOTER */
 footer {
   background: #1F2933;
   color: white;
   text-align: center;
   padding: 20px;
 }
+
