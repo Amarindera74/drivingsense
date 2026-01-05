@@ -1,0 +1,48 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1F2933;
+}
+
+header {
+  background: #0A5ED7;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.btn {
+  background: white;
+  color: #0A5ED7;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.services .cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #f4f6f8;
+  padding: 20px;
+  width: 280px;
+  border-radius: 8px;
+}
+
+footer {
+  background: #1F2933;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
